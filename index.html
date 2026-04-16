@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+  <div class="container">
+
+    <div class="topbar-inner">
+      
+      <!-- LEFT -->
+      <div class="top-left">
+        <span><i class="bi bi-geo-alt"></i> 123 Street, Chennai</span>
+        <span><i class="bi bi-telephone"></i> +91 98765 43210</span>
+        <span><i class="bi bi-envelope"></i> info@example.com</span>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="top-right">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="https://cdn-icons-png.flaticon.com/512/1946/1946429.png" width="40">
+      <span class="logo-text ms-2">Real <span style="color: white;"> Estate </span></span>
+    </a>
+
+    <!-- Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse justify-content-center">
+      <ul class="navbar-nav gap-4">
+        <li class="nav-item"><a class="nav-link " href="index.html">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">ABOUT US</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">SERVICES</a></li>
+        <li class="nav-item"><a class="nav-link" href="#properties">PROPERTIES</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">GALLERY</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Icons -->
+    <!-- <div class="social-icons d-none d-lg-flex">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div> -->
+
+  </div>
+</nav>
+
+<!-- Sidebar (Mobile) -->
+<div class="offcanvas offcanvas-start" id="sidebar">
+  <div class="offcanvas-header">
+    <h5>Menu</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+
+  <div class="offcanvas-body">
+    <ul class="navbar-nav">
+      <li><a class="nav-link" href="index.html">HOME</a></li>
+      <li><a class="nav-link" href="#about">ABOUT US</a></li>
+      <li><a class="nav-link" href="#services">SERVICES</a></li>
+      <li><a class="nav-link" href="#properties">PROPERTIES</a></li>
+      <li><a class="nav-link" href="#gallery">GALLERY</a></li>
+      <li><a class="nav-link" href="#contact">CONTACT US</a></li>
+    </ul>
+
+    <!-- Social Icons Mobile -->
+    <div class="mt-4">
+      <a href="#"><i class="fab fa-facebook-f me-3"></i></a>
+      <a href="#"><i class="fab fa-instagram me-3"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- SIDEBAR (MOBILE) -->
+
+<section class="hero-section">
+  <div class="overlay"></div>
+
+  <div class="container">
+    <div class="row align-items-center min-vh-100">
+      
+      <div class="col-lg-7 text-white hero-content">
+     <h1>
+  <span id="typing"></span>
+</h1>
+
+        <p>
+          Discover premium properties, modern apartments, and luxury villas 
+          in prime locations. We help you find the perfect home that fits your lifestyle.
+        </p>
+
+        <a href="#services" class="btn hero-btn">
+          Explore Properties
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="property-section" >
+  <div class="container text-center">
+
+    <h2 class="section-title">Explore Our Properties</h2>
+    <p class="section-subtitle">Lorem ipsum dolor sit amet</p>
+
+    <div class="property-grid">
+
+      <div class="property-card" data-aos="flip-right">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+        <div class="overlay"></div>
+        <div class="content">
+          <h5>Town House</h5>
+          <span>2 Properties</span>
+        </div>
+      </div>
+
+      <div class="property-card" data-aos="flip-right">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+        <div class="overlay"></div>
+        <div class="content">
+          <h5>Modern Villa</h5>
+          <span>10 Properties</span>
+        </div>
+      </div>
+
+      <div class="property-card" data-aos="flip-right">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+        <div class="overlay"></div>
+        <div class="content">
+          <h5>Apartment</h5>
+          <span>3 Properties</span>
+        </div>
+      </div>
+
+      <div class="property-card" data-aos="flip-right">
+        <img src="images/h34.jpg.png">
+        <div class="overlay"></div>
+        <div class="content">
+          <h5>Single Family</h5>
+          <span>5 Properties</span>
+        </div>
+      </div>
+
+      <div class="property-card" data-aos="flip-right">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb">
+        <div class="overlay"></div>
+        <div class="content">
+          <h5>Office</h5>
+          <span>3 Properties</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="realestate-marquee-section" class="realestate-marquee-section mt-5" >
+  <div class="marquee-wrapper">
+
+    <div class="marquee-track">
+      <!-- REPEAT CONTENT -->
+      <span>Luxury Villas</span>
+      <span>Premium Apartments</span>
+      <span>Smart Homes</span>
+      <span>Commercial Spaces</span>
+      <span>Beachfront Properties</span>
+      <span>Investment Opportunities</span>
+
+      <!-- DUPLICATE for seamless loop -->
+      <span>Luxury Villas</span>
+      <span>Premium Apartments</span>
+      <span>Smart Homes</span>
+      <span>Commercial Spaces</span>
+      <span>Beachfront Properties</span>
+      <span>Investment Opportunities</span>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="about-modern" id="about" data-aos="zoom-in">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- IMAGE -->
+      <div class="col-lg-6">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="">
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="col-lg-6">
+        <div class="about-text">
+          <h6>ABOUT US</h6>
+          <h2>We Provide The Best Property Solutions</h2>
+
+          <p>
+            We specialize in helping clients find their dream homes with confidence. 
+            From modern apartments to luxury villas, we ensure quality, transparency, 
+            and value in every property.
+          </p>
+
+          <ul>
+            <li>✔ Trusted Real Estate Agents</li>
+            <li>✔ Premium Property Listings</li>
+            <li>✔ 100% Secure Transactions</li>
+          </ul>
+
+          <a href="#contact" class="btn-why">Read More</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="featured-pro" id="properties">
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header-row">
+      <div>
+        <h2>Featured Properties</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+
+      <div class="filters">
+        <button class="active">All Properties</button>
+      </div>
+    </div>
+
+    <!-- GRID -->
+    <div class="row g-4">
+
+      <!-- 🔁 12 CARDS -->
+      
+      <!-- CARD 1 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="card-pro">
+          <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+            <div class="badges">
+              <span class="sale">FOR SALE</span>
+              <span class="featured">FEATURED</span>
+            </div>
+          </div>
+          <div class="content">
+            <div class="top">
+              <h5>Luxury Family Home</h5>
+              <span>$395,000</span>
+            </div>
+            <p class="location"><i class="bi bi-geo-alt"></i> Chennai</p>
+            <div class="info">
+              <span><i class="bi bi-bed"></i> 4 Beds</span>
+              <span><i class="bi bi-badge-wc"></i> 2 Baths</span>
+              <span><i class="bi bi-arrows-fullscreen"></i> 400 sqft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-lg-4 col-md-6"  data-aos="flip-right">
+        <div class="card-pro">
+          <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+            <div class="badges">
+              <span class="sale">FOR SALE</span>
+            </div>
+          </div>
+          <div class="content">
+            <div class="top">
+              <h5>Modern Villa</h5>
+              <span>$280,000</span>
+            </div>
+            <p class="location"><i class="bi bi-geo-alt"></i> Bangalore</p>
+            <div class="info">
+              <span><i class="bi bi-bed"></i> 3 Beds</span>
+              <span><i class="bi bi-badge-wc"></i> 2 Baths</span>
+              <span><i class="bi bi-arrows-fullscreen"></i> 450 sqft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="card-pro">
+          <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+            <div class="badges">
+              <span class="rent">FOR RENT</span>
+            </div>
+          </div>
+          <div class="content">
+            <div class="top">
+              <h5>Apartment</h5>
+              <span>$250/month</span>
+            </div>
+            <p class="location"><i class="bi bi-geo-alt"></i> Hyderabad</p>
+            <div class="info">
+              <span><i class="bi bi-bed"></i> 2 Beds</span>
+              <span><i class="bi bi-badge-wc"></i> 1 Bath</span>
+              <span><i class="bi bi-arrows-fullscreen"></i> 300 sqft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🔁 COPY STYLE CONTINUES -->
+
+      <!-- CARD 4 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d"><div class="badges"><span class="sale">FOR SALE</span></div></div><div class="content"><div class="top"><h5>Luxury Villa</h5><span>$420,000</span></div><p class="location"><i class="bi bi-geo-alt"></i> Mumbai</p><div class="info"><span><i class="bi bi-bed"></i> 5 Beds</span><span><i class="bi bi-badge-wc"></i> 3 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 600 sqft</span></div></div></div></div>
+
+      <!-- CARD 5 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb"><div class="badges"><span class="rent">FOR RENT</span></div></div><div class="content"><div class="top"><h5>Office Space</h5><span>$500/month</span></div><p class="location"><i class="bi bi-geo-alt"></i> Delhi</p><div class="info"><span><i class="bi bi-bed"></i> 1 Room</span><span><i class="bi bi-badge-wc"></i> 1 Bath</span><span><i class="bi bi-arrows-fullscreen"></i> 200 sqft</span></div></div></div></div>
+
+      <!-- CARD 6 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae"><div class="badges"><span class="sale">FOR SALE</span></div></div><div class="content"><div class="top"><h5>Family House</h5><span>$310,000</span></div><p class="location"><i class="bi bi-geo-alt"></i> Pune</p><div class="info"><span><i class="bi bi-bed"></i> 3 Beds</span><span><i class="bi bi-badge-wc"></i> 2 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 350 sqft</span></div></div></div></div>
+
+      <!-- CARD 7 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be"><div class="badges"><span class="sale">FOR SALE</span></div></div><div class="content"><div class="top"><h5>Modern Flat</h5><span>$220,000</span></div><p class="location"><i class="bi bi-geo-alt"></i> Chennai</p><div class="info"><span><i class="bi bi-bed"></i> 2 Beds</span><span><i class="bi bi-badge-wc"></i> 2 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 280 sqft</span></div></div></div></div>
+
+      <!-- CARD 8 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d"><div class="badges"><span class="featured">FEATURED</span></div></div><div class="content"><div class="top"><h5>Premium Apartment</h5><span>$600,000</span></div><p class="location"><i class="bi bi-geo-alt"></i> Goa</p><div class="info"><span><i class="bi bi-bed"></i> 4 Beds</span><span><i class="bi bi-badge-wc"></i> 3 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 500 sqft</span></div></div></div></div>
+
+      <!-- CARD 9 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde"><div class="badges"><span class="rent">FOR RENT</span></div></div><div class="content"><div class="top"><h5>Studio Flat</h5><span>$150/month</span></div><p class="location"><i class="bi bi-geo-alt"></i> Kochi</p><div class="info"><span><i class="bi bi-bed"></i> 1 Bed</span><span><i class="bi bi-badge-wc"></i> 1 Bath</span><span><i class="bi bi-arrows-fullscreen"></i> 150 sqft</span></div></div></div></div>
+
+      <!-- CARD 10 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d"><div class="badges"><span class="sale">FOR SALE</span></div></div><div class="content"><div class="top"><h5>Luxury Bungalow</h5><span>$800,000</span></div><p class="location"><i class="bi bi-geo-alt"></i> Jaipur</p><div class="info"><span><i class="bi bi-bed"></i> 6 Beds</span><span><i class="bi bi-badge-wc"></i> 4 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 900 sqft</span></div></div></div></div>
+
+      <!-- CARD 11 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1600585154084-4e5fe7c39198"><div class="badges"><span class="featured">FEATURED</span></div></div><div class="content"><div class="top"><h5>Elegant House</h5><span>$470,000</span></div><p class="location"><i class="bi bi-geo-alt"></i> Coimbatore</p><div class="info"><span><i class="bi bi-bed"></i> 4 Beds</span><span><i class="bi bi-badge-wc"></i> 2 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 420 sqft</span></div></div></div></div>
+
+      <!-- CARD 12 -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right"><div class="card-pro"><div class="img-box"><img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154"><div class="badges"><span class="rent">FOR RENT</span></div></div><div class="content"><div class="top"><h5>City Apartment</h5><span>$300/month</span></div><p class="location"><i class="bi bi-geo-alt"></i> Trichy</p><div class="info"><span><i class="bi bi-bed"></i> 2 Beds</span><span><i class="bi bi-badge-wc"></i> 1 Bath</span><span><i class="bi bi-arrows-fullscreen"></i> 250 sqft</span></div></div></div></div>
+
+    </div>
+  </div>
+</section>
+
+<section class="city-section" id="services" data-aos="fade-down">
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="city-header">
+      <div>
+        <h2>Find Properties in These Cities</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <a href="#contact" style="background-color: black;padding: 10px;border-radius: 10px;color: white;" class="view-all">View All Cities →</a>
+    </div>
+
+    <!-- GRID -->
+    <div class="row g-4">
+
+      <!-- LEFT BIG -->
+      <div class="col-lg-5">
+        <div class="city-card big">
+          <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200">
+
+          <div class="overlay-box">
+            <span>8 Properties</span>
+            <h5>New York</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="col-lg-7">
+        <div class="row g-4">
+
+          <!-- CARD -->
+          <div class="col-md-6">
+            <div class="city-card">
+              <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200">
+              <div class="overlay-box">
+                <span>2 Properties</span>
+                <h5>Chicago</h5>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="city-card">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200">
+              <div class="overlay-box">
+                <span>1 Property</span>
+                <h5>Los Angeles</h5>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="city-card">
+              <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?q=80&w=1200">
+              <div class="overlay-box">
+                <span>0 Properties</span>
+                <h5>San Diego</h5>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="city-card">
+              <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?q=80&w=1200">
+              <div class="overlay-box">
+                <span>3 Properties</span>
+                <h5>Florida</h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="stats-section" data-aos="zoom-in">
+  <div class="container">
+    <div class="stats-box">
+
+      <div class="row align-items-center">
+
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6">
+          <div class="stats-text">
+            <h2>Take a look at our numbers</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+        </div>
+
+        <!-- RIGHT COUNTERS -->
+        <div class="col-lg-6">
+          <div class="row text-center stats-counter">
+
+            <div class="col-4">
+              <h3 class="counter" data-target="99">0</h3>
+              <p>Customer satisfaction</p>
+            </div>
+
+            <div class="col-4">
+              <h3 class="counter" data-target="50">0</h3>
+              <p>In property sales</p>
+            </div>
+
+            <div class="col-4">
+              <h3 class="counter" data-target="2600">0</h3>
+              <p>Successful sales</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="why-section" data-aos="fade-up">
+  <div class="container-fluid p-0">
+    <div class="row g-0 align-items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="col-lg-6">
+        <div class="why-img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200">
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="col-lg-6">
+        <div class="why-content">
+
+          <h2>Why You Should Work<br>With Us</h2>
+
+          <p class="desc">
+            Pellentesque egestas elementum egestas faucibus sem. Velit nunc egestas ut morbi.
+            Leo diam diam nibh eget fermentum massa pretium. Mi mauris nulla ac dictum ut mauris non.
+          </p>
+
+          <div class="row mt-4">
+
+            <div class="col-sm-6">
+              <h5>Buy or Rent Homes</h5>
+              <p>We sell your home at the best market price and very quickly as well.</p>
+            </div>
+
+            <div class="col-sm-6">
+              <h5>Trusted by Thousands</h5>
+              <p>We offer you free consultancy to get a loan for your new home.</p>
+            </div>
+
+          </div>
+
+          <a href="#contact" class="btn-why">
+            Learn More →
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="testimonial-pro">
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="test-header">
+      <div class="left">
+        <h2>What our customers are<br>saying us?</h2>
+      </div>
+
+      <div class="right">
+        <div class="stat">
+          <h4>10m+</h4>
+          <span>Happy People</span>
+        </div>
+
+        <div class="stat">
+          <h4>4.88</h4>
+          <span>Overall rating</span>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARDS -->
+    <div class="row g-4">
+
+      <!-- CARD -->
+      <div class="col-lg-4 col-md-6">
+        <div class="test-box">
+          
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg">
+            <div>
+              <h6>Cameron Williamson</h6>
+              <span>Designer</span>
+            </div>
+          </div>
+
+          <div class="quote">”</div>
+
+          <p>
+            Searches for multiplexes, property comparisons, and the loan estimator.
+            Works great. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="test-box">
+          
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+            <div>
+              <h6>Esther Howard</h6>
+              <span>Marketing</span>
+            </div>
+          </div>
+
+          <div class="quote">”</div>
+
+          <p>
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.
+          </p>
+
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="test-box">
+          
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg">
+            <div>
+              <h6>Devon Lane</h6>
+              <span>Developer</span>
+            </div>
+          </div>
+
+          <div class="quote">”</div>
+
+          <p>
+            Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section class="contact-section py-5" data-aos="fade-down" id="contact" >
+  <div class="container">
+    <div class="contact-wrapper">
+
+      <div class="row g-0 align-items-center">
+
+        <!-- Form Area -->
+        <div class="col-lg-6 p-5 form-area">
+
+          <h3 class="contact-title text-center mb-4">GET IN TOUCH</h3>
+
+        <form id="contactForm">
+
+            <div class="mb-4">
+                <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                class="form-control contact-input"
+                placeholder="Your Name*"
+                required
+                >
+            </div>
+
+            <div class="mb-4">
+                <input
+                type="text"
+                id="phone"
+                name="phone"
+                class="form-control contact-input"
+                placeholder="Phone Number*"
+                required
+                >
+            </div>
+
+            <div class="mb-4">
+                <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control contact-input"
+                placeholder="Email*"
+                required
+                >
+            </div>
+
+            <div class="mb-4">
+                <select
+                id="propertyType"
+                name="propertyType"
+                class="form-control contact-input"
+                required
+                >
+                <option value="">Property Type</option>
+                <option value="Apartments">Apartments</option>
+                <option value="Villas">Villas</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <textarea
+                id="message"
+                name="message"
+                rows="4"
+                class="form-control contact-input"
+                placeholder="Message"
+                required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn submit-btn w-100" style="background-color:black ;color: white;padding: 8px;">
+                SUBMIT
+            </button>
+
+        </form>
+
+
+        </div>
+
+        <!-- Image -->
+        <div class="col-lg-6">
+          <img  loading="lazy" src="images/698.png" class="img-fluid contact-img" alt="">
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="heros-pro">
+  <div class="heros-overlay"></div>
+
+  <div class="container">
+    <div class="heros-content text-center">
+      
+      <h1>Discover a place you'll<br>love to live</h1>
+
+      <p>
+        Pellentesque egestas elementum egestas faucibus sem. Velit nunc egestas ut morbi.
+        Leo diam diam nibh eget fermentum massa pretium.
+      </p>
+
+      <a href="#contact" class="btn hero-btn">
+        View Properties →
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="gallery-section" id="gallery">
+  <div class="container">
+
+    <h2 class="gallery-title text-center">Our Property Gallery</h2>
+
+    <div class="row g-4">
+
+      <!-- 9 IMAGES -->
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200">
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200">
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1200">
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200">
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200">
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?q=80&w=1200">
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1200">
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200">
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=1200">
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<footer class="footer-section">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- LOGO + ABOUT -->
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-about">
+          <h3 class="logo">🏡 RealEstate</h3>
+          <p>
+            We help you find the perfect home with trusted property listings,
+            expert advice, and seamless buying experience.
+          </p>
+
+          <div class="footer-social">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="col-lg-2 col-md-6">
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-contact">
+          <h5>Contact Us</h5>
+
+          <p><i class="bi bi-geo-alt"></i> Chennai, Tamil Nadu, India</p>
+          <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+          <p><i class="bi bi-envelope"></i> info@realestate.com</p>
+        </div>
+      </div>
+
+      <!-- EXTRA / NEWSLETTER -->
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-news">
+          <h5>Newsletter</h5>
+          <p>Subscribe to get latest property updates.</p>
+
+          <div class="newsletter-box">
+            <input type="email" placeholder="Your email">
+            <button>Send</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+      <p>© 2026 RealEstate. All Rights Reserved.</p>
+    </div>
+
+  </div>
+</footer>
+<button id="scrollTopBtn">
+  <i class="fa fa-arrow-up"></i>
+</button>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/919876543210?text=Hello%20I%20would%20like%20to%20enquire%20about%20properties"
+   class="whatsapp-btn"
+   target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const btn = document.getElementById("scrollTopBtn");
+
+  // Scroll show/hide
+  window.addEventListener("scroll", function () {
+    if (window.scrollY > 200) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  });
+
+  // Scroll to top
+  btn.addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+
+});
+</script>
+
+<script>
+    function openSidebar() {
+  document.getElementById("sidebar").classList.add("active");
+}
+
+function closeSidebar() {
+  document.getElementById("sidebar").classList.remove("active");
+}
+</script>
+
+<script>
+const counters = document.querySelectorAll('.counter');
+
+counters.forEach(counter => {
+  const updateCount = () => {
+    const target = +counter.getAttribute('data-target');
+    const current = +counter.innerText;
+
+    const increment = target / 100;
+
+    if (current < target) {
+      counter.innerText = Math.ceil(current + increment);
+      setTimeout(updateCount, 20);
+    } else {
+      counter.innerText = target;
+    }
+  };
+
+  updateCount();
+});
+</script>
+
+<script>
+const text = "Find Your Dream Home With Trusted Experts";
+
+let charIndex = 0;
+let isDeleting = false;
+
+function typeEffect() {
+  const display = document.getElementById("typing");
+
+  if (isDeleting) {
+    display.innerHTML = text.substring(0, charIndex--);
+  } else {
+    display.innerHTML = text.substring(0, charIndex++);
+  }
+
+  let speed = isDeleting ? 40 : 80;
+
+  if (!isDeleting && charIndex === text.length) {
+    speed = 1500; // pause after typing
+    isDeleting = true;
+  } 
+  else if (isDeleting && charIndex === 0) {
+    isDeleting = false;
+    speed = 500; // pause before typing again
+  }
+
+  setTimeout(typeEffect, speed);
+}
+
+typeEffect();
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</html>
